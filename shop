@@ -1,0 +1,318 @@
+<style>
+
+/* ---------- GLOBAL ---------- */
+
+.cordillera-container {
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 24px 16px 80px;
+
+  color: #111;
+
+}
+
+
+
+.cordillera-container h1 {
+
+  font-size: 36px;
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.cordillera-container p {
+
+  color: #555;
+
+  max-width: 700px;
+
+  line-height: 1.6;
+
+}
+
+
+
+/* ---------- NAV ---------- */
+
+.cordillera-nav {
+
+  display: flex;
+
+  gap: 24px;
+
+  margin: 32px 0 24px;
+
+  border-bottom: 1px solid #e5e5e5;
+
+  padding-bottom: 12px;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.cordillera-nav a {
+
+  text-decoration: none;
+
+  color: #111;
+
+  font-weight: 500;
+
+}
+
+
+
+.cordillera-nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+/* ---------- GRID ---------- */
+
+.cordillera-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+  gap: 28px;
+
+}
+
+
+
+/* ---------- PRODUCT CARD ---------- */
+
+.product-card {
+
+  border-radius: 6px;
+
+}
+
+
+
+.product-image {
+
+  background: #f6f6f6;
+
+  border-radius: 6px;
+
+  overflow: hidden;
+
+}
+
+
+
+.product-image img {
+
+  width: 100%;
+
+  display: block;
+
+}
+
+
+
+.product-info {
+
+  margin-top: 12px;
+
+}
+
+
+
+.product-title {
+
+  font-weight: 600;
+
+  margin-bottom: 6px;
+
+}
+
+
+
+.product-price {
+
+  font-weight: 600;
+
+  margin-top: 4px;
+
+}
+
+
+
+.product-rating {
+
+  color: #000;
+
+  font-size: 14px;
+
+}
+
+
+
+/* ---------- FILTER BUTTON ---------- */
+
+.filter-button {
+
+  position: fixed;
+
+  bottom: 24px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: #000;
+
+  color: #fff;
+
+  padding: 14px 28px;
+
+  border-radius: 30px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+}
+
+</style>
+
+
+
+<div class="cordillera-container">
+
+
+
+  <!-- HEADER -->
+
+  <h1>Women’s Clothing</h1>
+
+  <p>
+
+    Designed for durability, movement, and everyday wear. Cordillera women’s
+
+    apparel is built for mountains, cities, and everything in between.
+
+  </p>
+
+
+
+  <!-- NAVIGATION -->
+
+  <div class="cordillera-nav">
+
+    <a href="#">New Arrivals</a>
+
+    <a href="#">Jackets & Vests</a>
+
+    <a href="#">Fleece</a>
+
+    <a href="#">Tops</a>
+
+    <a href="#">Bottoms</a>
+
+  </div>
+
+
+
+  <!-- PRODUCT GRID -->
+
+  <div class="cordillera-grid">
+
+
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <img src="https://via.placeholder.com/500x600" alt="Alpine Shell Jacket">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-title">Alpine Shell Jacket</div>
+
+        <div class="product-rating">★★★★★ (21)</div>
+
+        <div class="product-price">£320</div>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <img src="https://via.placeholder.com/500x600" alt="Summit Insulated Bib">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-title">Summit Insulated Bib</div>
+
+        <div class="product-rating">★★★★☆ (28)</div>
+
+        <div class="product-price">£290</div>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <img src="https://via.placeholder.com/500x600" alt="Cordillera Fleece">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-title">Cordillera Fleece Pullover</div>
+
+        <div class="product-rating">★★★★★ (14)</div>
+
+        <div class="product-price">£140</div>
+
+      </div>
+
+    </div>
+
+
+
+  </div>
+
+</div>
+
+
+
+<div class="filter-button">Filter & Sort</div>
+
